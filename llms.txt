@@ -6,7 +6,7 @@ Last updated: 2026-09-22
 
 ## About
 
-Altan Sezer Ayan (A.S.A) is a software engineer and entrepreneur focused on AI-first tooling, fintech automation, synthetic data generation, and developer productivity. He operates under the ASA Intelligence brand — a single-founder + AI team model for building lean, high-quality software products.
+Altan Sezer Ayan (A.S.A) is a software engineer and entrepreneur focused on AI-first tooling, fintech automation, and developer productivity. He operates under the ASA Intelligence brand — a single-founder + AI team model for building lean, high-quality software products.
 
 ## Projects
 
