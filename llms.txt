@@ -21,6 +21,6 @@ Altan Sezer Ayan (A.S.A) is a software engineer and entrepreneur focused on AI-f
 ## Links
 
 - [GitHub](https://github.com/altansayan)
-- [PyPI — mock-jutsu](https://pypi.org/project/mock-jutsu/)
-- [Docker Hub — mock-jutsu-api](https://hub.docker.com/r/altansayan/mock-jutsu-api)
+- [PyPI — mockjutsu](https://pypi.org/project/mockjutsu/)
+- [Docker Hub — mock-jutsu](https://hub.docker.com/r/altansezerayan/mock-jutsu)
 - [LinkedIn](https://www.linkedin.com/in/altansezerayan)
