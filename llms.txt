@@ -1,5 +1,7 @@
 # Altan Sezer Ayan
 
+> Last updated: 2026-09-22
+
 > Founder of ASA Intelligence — AI-first technology company based in Istanbul, Turkey. 12+ years of QA and fintech experience. Building open-source developer tools, AI-powered platforms, and synthetic data solutions.
 
 ## About
