@@ -1,8 +1,8 @@
 # Altan Sezer Ayan
 
-> Founder of ASA Intelligence — an AI-first technology company based in Istanbul, Turkey. Software engineer and entrepreneur with 12+ years of QA and fintech experience, building open-source developer tools, AI-powered platforms, and synthetic test data solutions.
+> Based in Istanbul, Turkey. Software engineer and entrepreneur with 12+ years of QA and fintech experience, building open-source developer tools, AI-powered platforms, and test data solutions.
 
-Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthetic data generation, and developer productivity. He operates under the ASA Intelligence brand using a single-founder + AI team model. His flagship open-source ecosystem is Mock Jutsu, a zero-dependency algorithmic synthetic test data engine generating 395+ format- and checksum-valid data types across 49 categories and 6 locales (TR, UK, US, DE, FR, RU), including IBAN (MOD-97), Luhn card numbers, BIC/SWIFT, TCKN, ISIN, VIN, NHS, and MRZ, with PCI DSS / GDPR / KVKK masking support. It is available as a CLI, Python SDK, Java library, REST API, Docker container, and Apache JMeter plugin.
+Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthetic data generation, and developer productivity. He operates under the ASA Intelligence brand using a single-founder + AI team model. His flagship open-source ecosystem is Mock Jutsu, a zero-dependency algorithmic test data engine generating 395+ format- and checksum-valid data types across 49 categories and 6 locales (TR, UK, US, DE, FR, RU), including IBAN (MOD-97), Luhn card numbers, BIC/SWIFT, TCKN, ISIN, VIN, NHS, and MRZ, with PCI DSS / GDPR / KVKK masking support. It is available as a CLI, Python SDK, Java (Maven / Gradle) library, REST API, Docker container, and Apache JMeter plugin.
 
 - Intended use: All Mock Jutsu outputs are algorithmically synthesized and fictitious; intended strictly for development, QA automation, load testing, and software testing environments.
 - Last updated: 2026-12-03
@@ -12,7 +12,7 @@ Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthe
 - [Mock Jutsu — Official Page](https://altansayan.github.io/mock-jutsu-api/): Main landing page for the open-source synthetic test data generator (395+ data types across banking, identity, payments, crypto, health, and more).
 - [Mock Jutsu Core (CLI, Python SDK, REST API)](https://github.com/altansayan/mock-jutsu-api): Primary source repository for the Mock Jutsu engine, CLI, Python package, and REST API.
 - [Mock Jutsu Java Library](https://github.com/altansayan/mock-jutsu-java): Zero-dependency Java library (MIT License) generating realistic mock data across identity, financial, telecom, health, IoT, and more.
-- [Mock Jutsu JMeter Plugin](https://github.com/altansayan/mock-jutsu-jmeter): Native Apache JMeter plugin (JMeter 5.5+, Java 17+, MIT License) for generating checksum-valid synthetic test data directly inside test plans without scripting.
+- [Mock Jutsu JMeter Plugin](https://github.com/altansayan/mock-jutsu-jmeter): Native Apache JMeter plugin (JMeter 5.5+, Java 17+, MIT License) for generating checksum-valid  test data directly inside test plans without scripting.
 - [Altan Sezer Ayan — Portfolio](https://altansayan.github.io/): Personal site and project index for Altan Sezer Ayan and ASA Intelligence.
 
 ## Documentation
