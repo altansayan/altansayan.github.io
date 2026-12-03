@@ -1,28 +1,52 @@
 # Altan Sezer Ayan
 
-Last updated: 2026-09-22
+> Founder of ASA Intelligence — an AI-first technology company based in Istanbul, Turkey. Software engineer and entrepreneur with 12+ years of QA and fintech experience, building open-source developer tools, AI-powered platforms, and synthetic test data solutions.
 
-> Founder of ASA Intelligence — AI-first technology company based in Istanbul, Turkey. 12+ years of QA and fintech experience. Building open-source developer tools, AI-powered platforms, and synthetic data solutions.
+Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthetic data generation, and developer productivity. He operates under the ASA Intelligence brand using a single-founder + AI team model. His flagship open-source ecosystem is Mock Jutsu, a zero-dependency algorithmic synthetic test data engine generating 395+ format- and checksum-valid data types across 49 categories and 6 locales (TR, UK, US, DE, FR, RU), including IBAN (MOD-97), Luhn card numbers, BIC/SWIFT, TCKN, ISIN, VIN, NHS, and MRZ, with PCI DSS / GDPR / KVKK masking support. It is available as a CLI, Python SDK, Java library, REST API, Docker container, and Apache JMeter plugin.
 
-## About
+- Intended use: All Mock Jutsu outputs are algorithmically synthesized and fictitious; intended strictly for development, QA automation, load testing, and software testing environments.
+- Last updated: 2026-12-03
 
-Altan Sezer Ayan (A.S.A) is a software engineer and entrepreneur focused on AI-first tooling, fintech automation, data generation, and developer productivity. He operates under the ASA Intelligence brand — a single-founder + AI team model for building lean, high-quality software products, including Mock Jutsu, an open-source test data generator.
+## Projects & Repositories
 
-## Projects
-
-- [Mock Jutsu](https://altansayan.github.io/mock-jutsu-api/): Open-source synthetic test data generator. 395+ data types across banking, identity, payments, crypto, health, and more. Available as CLI, Python library, and REST API.
+- [Mock Jutsu — Official Page](https://altansayan.github.io/mock-jutsu-api/): Main landing page for the open-source synthetic test data generator (395+ data types across banking, identity, payments, crypto, health, and more).
+- [Mock Jutsu Core (CLI, Python SDK, REST API)](https://github.com/altansayan/mock-jutsu-api): Primary source repository for the Mock Jutsu engine, CLI, Python package, and REST API.
+- [Mock Jutsu Java Library](https://github.com/altansayan/mock-jutsu-java): Zero-dependency Java library (MIT License) generating realistic mock data across identity, financial, telecom, health, IoT, and more.
+- [Mock Jutsu JMeter Plugin](https://github.com/altansayan/mock-jutsu-jmeter): Native Apache JMeter plugin (JMeter 5.5+, Java 17+, MIT License) for generating checksum-valid synthetic test data directly inside test plans without scripting.
+- [Altan Sezer Ayan — Portfolio](https://altansayan.github.io/): Personal site and project index for Altan Sezer Ayan and ASA Intelligence.
 
 ## Documentation
 
-- [Mock Jutsu HOW-TO (English)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/EN/HOW-TO-MockJutsu-EN.html): Full reference for all 395 data types with CLI examples, Python usage, REST API, and validation rules.
-- [Mock Jutsu HOW-TO (Turkish)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/TR/HOW-TO-MockJutsu-TR.html): Türkçe referans dokümantasyon.
-- [Mock Jutsu HOW-TO (German)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/DE/HOW-TO-MockJutsu-DE.html): Deutsche Referenzdokumentation.
-- [Mock Jutsu HOW-TO (French)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/FR/HOW-TO-MockJutsu-FR.html): Documentation de référence en français.
-- [Mock Jutsu HOW-TO (Russian)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/RU/HOW-TO-MockJutsu-RU.html): Справочная документация на русском.
+- [Mock Jutsu HOW-TO (English)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/EN/HOW-TO-MockJutsu-EN.html): Complete English technical reference covering all data types with CLI examples, Python usage, REST API endpoints, and validation rules.
+- [Mock Jutsu REST API Docs (Postman)](https://documenter.getpostman.com/view/336518/2sBXwyJ7qH): Interactive Postman API documentation covering Core, Generate by Type, Bulk, Template, Profile & Company, Export endpoints, and masking toggle (`pip` and Docker quickstarts included).
 
-## Links
+## Articles & Guides
 
-- [GitHub](https://github.com/altansayan)
-- [PyPI — mockjutsu](https://pypi.org/project/mockjutsu/)
-- [Docker Hub — mock-jutsu](https://hub.docker.com/r/altansezerayan/mock-jutsu)
-- [LinkedIn](https://www.linkedin.com/in/altansezerayan)
+- [Stop Hardcoding Test Data: Generate 395+ Realistic Banking & Fintech Values Instantly (Dev.to)](https://dev.to/altansezerayan/stop-hardcoding-test-data-generate-395-realistic-banking-fintech-values-instantly-1476): Practical guide to replacing hardcoded test fixtures with format- and checksum-valid banking and fintech synthetic data using Mock Jutsu.
+- [Stop Using Random Strings in JMeter: Generate Algorithmically Correct Mock Data with Mock Jutsu (Dev.to)](https://dev.to/altansezerayan/stop-using-random-strings-in-jmeter-generate-algorithmically-correct-mock-data-with-mock-jutsu-5039): Step-by-step load testing tutorial for generating algorithmically valid synthetic data directly inside Apache JMeter with the Mock Jutsu plugin.
+
+## Packages & Distribution
+
+- [PyPI — mockjutsu](https://pypi.org/project/mockjutsu/): Official Python package and CLI distribution (`pip install mockjutsu`).
+- [Maven Central — mockjutsu](https://central.sonatype.com/artifact/io.github.altansayan/mockjutsu): Official zero-dependency Java artifact (`io.github.altansayan:mockjutsu`, MIT License) on Maven Central.
+- [Docker Hub — mock-jutsu](https://hub.docker.com/r/altansezerayan/mock-jutsu): Official container image (`altansezerayan/mock-jutsu`) for running the Mock Jutsu REST API service.
+- [JMeter Plugins Catalogue — mock-jutsu](https://jmeter-plugins.org/?search=mock-jutsu): Official Apache JMeter Plugins Manager listing (`ID: mock-jutsu`, v1.1.2) with versioned downloads and requirements.
+
+## Ecosystem & Listings
+
+- [Awesome Fintech (Moov)](https://github.com/moov-io/awesome-fintech): Curated open-source fintech directory featuring Mock Jutsu under Banking Infrastructure.
+- [Awesome Testing](https://github.com/TheJambo/awesome-testing): Curated software testing directory featuring Mock Jutsu under Software / Test Data Management.
+- [Product Hunt — Mock Jutsu](https://www.producthunt.com/products/mock-jutsu): Product Hunt launch page for Mock Jutsu under Open Source, Fintech, and Developer Tools.
+- [AlternativeTo — Mock Jutsu](https://alternativeto.net/software/mock-jutsu/about/): Software directory profile listing Mock Jutsu as a free, open-source (MIT) test data generator for Windows, Mac, and Linux.
+
+## Optional
+
+- [Mock Jutsu HOW-TO (Turkish)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/TR/HOW-TO-MockJutsu-TR.html): Türkçe referans dokümantasyonu ve kullanım örnekleri.
+- [Mock Jutsu HOW-TO (German)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/DE/HOW-TO-MockJutsu-DE.html): Deutsche Referenzdokumentation für Mock Jutsu.
+- [Mock Jutsu HOW-TO (French)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/FR/HOW-TO-MockJutsu-FR.html): Documentation de référence en français pour Mock Jutsu.
+- [Mock Jutsu HOW-TO (Russian)](https://altansayan.github.io/mock-jutsu-api/HOW-TO/RU/HOW-TO-MockJutsu-RU.html): Справочная документация на русском языке для Mock Jutsu.
+- [Java Projelerinde Mock (Sahte) Veri Üretimi ve Birim (Unit) Testleri: Mock Jutsu Rehberi (LinkedIn, Turkish)](https://www.linkedin.com/pulse/java-projelerinde-mock-sahte-veri-%C3%BCretimi-ve-birim-unit-ayan-nivdf/): Java projelerinde JUnit/Mockito yaklaşımı ile `mock-jutsu-java` kullanarak sentetik test verisi üretimi arasındaki farkları anlatan Türkçe rehber.
+- [Stop Using Random Strings in JMeter (Medium Cross-post)](https://medium.com/@altansezerayan/stop-using-random-strings-in-jmeter-generate-algorithmically-correct-mock-data-with-mock-jutsu-af4ef83562e2): Medium publication mirror of the JMeter synthetic data guide.
+- [Mock Jutsu JMeter Plugin Benchmark](https://github.com/altansayan/mock-jutsu-jmeter-plugin-benchmark): Performance benchmark repository for the Mock Jutsu JMeter plugin.
+- [GitHub Profile](https://github.com/altansayan): Open-source repositories and activity by Altan Sezer Ayan.
+- [LinkedIn Profile](https://www.linkedin.com/in/altansezerayan): Professional background, experience, and contact profile.
