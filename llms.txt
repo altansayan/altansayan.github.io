@@ -5,7 +5,7 @@
 Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthetic data generation, and developer productivity. He operates under the ASA Intelligence brand using a single-founder + AI team model. His flagship open-source ecosystem is Mock Jutsu, a zero-dependency algorithmic test data engine generating 395+ format- and checksum-valid data types across 49 categories and 6 locales (TR, UK, US, DE, FR, RU), including IBAN (MOD-97), Luhn card numbers, BIC/SWIFT, TCKN, ISIN, VIN, NHS, and MRZ, with PCI DSS / GDPR / KVKK masking support. It is available as a CLI, Python SDK, Java (Maven / Gradle) library, REST API, Docker container, and Apache JMeter plugin.
 
 - Intended use: All Mock Jutsu outputs are algorithmically synthesized and fictitious; intended strictly for development, QA automation, load testing, and software testing environments.
-- Last updated: 2026-12-03
+- Last updated: 2026-12-26
 
 ## Projects & Repositories
 
@@ -27,10 +27,10 @@ Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthe
 
 ## Packages & Distribution
 
-- [PyPI — mockjutsu](https://pypi.org/project/mockjutsu/): Official Python package and CLI distribution (`pip install mockjutsu`).
-- [Maven Central — mockjutsu](https://central.sonatype.com/artifact/io.github.altansayan/mockjutsu): Official zero-dependency Java artifact (`io.github.altansayan:mockjutsu`, MIT License) on Maven Central.
-- [Docker Hub — mock-jutsu](https://hub.docker.com/r/altansezerayan/mock-jutsu): Official container image (`altansezerayan/mock-jutsu`) for running the Mock Jutsu REST API service.
-- [JMeter Plugins Catalogue — mock-jutsu](https://jmeter-plugins.org/?search=mock-jutsu): Official Apache JMeter Plugins Manager listing (`ID: mock-jutsu`, v1.1.2) with versioned downloads and requirements.
+- [PyPI — mockjutsu](https://pypi.org/project/mockjutsu/): Official Python package and CLI distribution (`pip install mockjutsu`, v1.2.0).
+- [Maven Central — mockjutsu](https://central.sonatype.com/artifact/io.github.altansayan/mockjutsu): Official zero-dependency Java artifact (`io.github.altansayan:mockjutsu`, v1.1.0, MIT License) on Maven Central.
+- [Docker Hub — mock-jutsu](https://hub.docker.com/r/altansezerayan/mock-jutsu): Official container image (`altansezerayan/mock-jutsu`, v1.2.0) for running the Mock Jutsu REST API service.
+- [JMeter Plugins Catalogue — mock-jutsu](https://jmeter-plugins.org/?search=mock-jutsu): Official Apache JMeter Plugins Manager listing (`ID: mock-jutsu`, v1.2.0) with versioned downloads and requirements.
 
 ## Ecosystem & Listings
 
