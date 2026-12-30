@@ -39,6 +39,7 @@ Altan Sezer Ayan (A.S.A) focuses on AI-first tooling, fintech automation, synthe
 - [Awesome NestJS](https://github.com/nestjs/awesome-nestjs): Curated NestJS resources directory featuring Mock Jutsu under Testing / Utilities.
 - [Awesome Django](https://github.com/shahraizali/awesome-django): Curated Django resources directory featuring Mock Jutsu under Testing.
 - [Awesome Python Testing](https://github.com/cleder/awesome-python-testing): Curated Python testing directory featuring Mock Jutsu under Fake Data.
+- [Awesome PII Tools](https://github.com/henrikaronsson/awesome-pii-tools): Curated PII tools directory featuring Mock Jutsu under Fake Data Generation.
 - [Product Hunt — Mock Jutsu](https://www.producthunt.com/products/mock-jutsu): Product Hunt launch page for Mock Jutsu under Open Source, Fintech, and Developer Tools.
 - [AlternativeTo — Mock Jutsu](https://alternativeto.net/software/mock-jutsu/about/): Software directory profile listing Mock Jutsu as a free, open-source (MIT) test data generator for Windows, Mac, and Linux.
 
